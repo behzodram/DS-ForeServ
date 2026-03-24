@@ -1,0 +1,10 @@
+{
+    "manifest": 
+    { 
+        "minSdkVersion": 21,
+        "targetSdkVersion": 31,
+        "debuggable": true,
+        "addPermissions": "FOREGROUND_SERVICE, RECEIVE_BOOT_COMPLETED, WAKE_LOCK",
+        "homeScreen": false
+    }
+}
